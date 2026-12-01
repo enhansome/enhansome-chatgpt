@@ -19,7 +19,7 @@
             "open_issues": 11,
             "owner": "acheong08",
             "repo": "ChatGPT",
-            "stars": 28024,
+            "stars": 28026,
             "topics": [
               "chatgpt",
               "cli",
@@ -48,7 +48,7 @@
             "open_issues": 15,
             "owner": "transitive-bullshit",
             "repo": "agentic",
-            "stars": 18076,
+            "stars": 18075,
             "topics": [
               "agents",
               "ai",
@@ -74,7 +74,7 @@
             "open_issues": 35,
             "owner": "rawandahmad698",
             "repo": "PyChatGPT",
-            "stars": 4178,
+            "stars": 4177,
             "topics": [
               "chatgpt",
               "openai",
@@ -147,7 +147,7 @@
             "open_issues": 106,
             "owner": "wong2",
             "repo": "chatgpt-google-extension",
-            "stars": 12997,
+            "stars": 12996,
             "topics": [
               "browser-extension",
               "chatgpt",
@@ -173,7 +173,7 @@
             "open_issues": 96,
             "owner": "interstellard",
             "repo": "chatgpt-advanced",
-            "stars": 6411,
+            "stars": 6410,
             "topics": [
               "ai",
               "browser-extension",
@@ -295,10 +295,10 @@
             "language": "Rust",
             "license": null,
             "last_commit": "2024-08-29T17:58:11Z",
-            "open_issues": 967,
+            "open_issues": 966,
             "owner": "lencx",
             "repo": "ChatGPT",
-            "stars": 54688,
+            "stars": 54689,
             "topics": [
               "ai",
               "app",
@@ -410,7 +410,7 @@
             "open_issues": 60,
             "owner": "m1guelpf",
             "repo": "chatgpt-telegram",
-            "stars": 3873,
+            "stars": 3872,
             "topics": [
               "gpt-3",
               "gptchat",
@@ -716,7 +716,7 @@
             "open_issues": 0,
             "owner": "shobrook",
             "repo": "adrenaline",
-            "stars": 3731,
+            "stars": 3729,
             "topics": [
               "ai",
               "chatbot",
@@ -802,7 +802,7 @@
             "open_issues": 19,
             "owner": "shobrook",
             "repo": "wut",
-            "stars": 1425,
+            "stars": 1426,
             "topics": []
           },
           "first_seen": "2026-08-28T21:57:30.017Z"
@@ -1019,7 +1019,7 @@
             "open_issues": 3,
             "owner": "gofireflyio",
             "repo": "aiac",
-            "stars": 3780,
+            "stars": 3781,
             "topics": [
               "ai",
               "amazon-bedrock",
@@ -1111,7 +1111,7 @@
             "open_issues": 8,
             "owner": "beelzebub-labs",
             "repo": "beelzebub",
-            "stars": 2264,
+            "stars": 2268,
             "topics": [
               "acis",
               "agentic-ai-security",
@@ -1163,7 +1163,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T20:10:07.692Z",
+    "last_updated": "2026-12-01T01:30:02.998Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome tools, demos, docs for ChatGPT and GPT-3",
@@ -1172,10 +1172,10 @@
       "language": null,
       "license": null,
       "last_commit": "2025-10-15T20:35:53Z",
-      "open_issues": 166,
+      "open_issues": 167,
       "owner": "humanloop",
       "repo": "awesome-chatgpt",
-      "stars": 8203,
+      "stars": 8202,
       "topics": [
         "chatgpt",
         "gpt-3",
